@@ -4,4 +4,4 @@ First Robotics currently uses the Visual Studio Code development environment.  T
 
 [VS Code Java Pack](https://code.visualstudio.com/docs/java/java-tutorial)
 
-[/images/java coding pack install.png]
+[[/images/Java Coding Pack Install.png|Link to install Java Coding Pack]]
