@@ -1,6 +1,6 @@
 # Learning Java
 
-[[Installing Tools|Installing Tools]]
+[[Installing Java Tools|Installing Java Tools]]
 
 Lesson #1
 
