@@ -1,6 +1,6 @@
 # Welcome to the Trex Coding Team Wiki!
 
-Learning Java
+[Learning Java](Learning Java)
 
 Learning Java with the Robot
 
