@@ -7,3 +7,6 @@ https://github.com/wpilibsuite/allwpilib/releases
 Install Github:
 https://git-scm.com/downloads
 
+Install CTRE Package:
+http://www.ctr-electronics.com/hro.html#product_tabs_technical_resources
+
