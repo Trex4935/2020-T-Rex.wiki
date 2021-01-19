@@ -8,5 +8,5 @@ Install Github:
 https://git-scm.com/downloads
 
 Install CTRE Package:
-http://www.ctr-electronics.com/hro.html#product_tabs_technical_resources
+https://github.com/CrossTheRoadElec/Phoenix-Releases/releases/tag/v5.19.4.1
 
