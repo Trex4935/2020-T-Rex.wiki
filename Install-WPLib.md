@@ -7,6 +7,3 @@ https://github.com/wpilibsuite/allwpilib/releases
 Install Github:
 https://git-scm.com/downloads
 
-Install Navi-X Libraries:
-https://pdocs.kauailabs.com/navx-mxp/software/roborio-libraries/java/
-
