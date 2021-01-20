@@ -4,7 +4,7 @@ https://www.ni.com/en-us/support/downloads/drivers/download.frc-game-tools.html
 Install 2021 WPLib:
 https://github.com/wpilibsuite/allwpilib/releases
 
-Install Github:
+Install Git:
 https://git-scm.com/downloads
 
 Install CTRE Package:
