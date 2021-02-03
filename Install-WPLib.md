@@ -22,3 +22,8 @@ https://github.com/CrossTheRoadElec/Phoenix-Releases/releases/tag/v5.19.4.1
 * Launch the install
 * Take the default (keep clicking next)
 
+Install Navi-MX Support
+https://pdocs.kauailabs.com/navx-mxp/software/roborio-libraries/java/
+* Scroll down to the ONLINE INSTALLATION METHOD section
+* Follow the directions listed there
+
