@@ -24,6 +24,6 @@ https://github.com/CrossTheRoadElec/Phoenix-Releases/releases/tag/v5.19.4.1
 
 Install navX-MXP Support:  
 https://pdocs.kauailabs.com/navx-mxp/software/roborio-libraries/java/
-* Scroll down to the ONLINE INSTALLATION METHOD section
+* Scroll down to the **Offline Installation Method** section
 * Follow the directions listed there
 * When prompted build the software
